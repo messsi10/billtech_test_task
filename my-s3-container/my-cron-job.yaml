@@ -4,7 +4,7 @@ metadata:
   name: s3-uploader-cron
   namespace: default
 spec:
-  schedule: "* * * * *"  # запуск щогодини о 0-й хвилині
+  schedule: "0 * * * *"
   jobTemplate:
     spec:
       template:
