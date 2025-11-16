@@ -46,9 +46,9 @@ module "eks" {
   source = "./module/eks"
 
   region           = var.region
-  eks_cluster_name = var.eks_cluster_name         # Name of the EKS cluster to create
-  cluster_version  = var.cluster_version          # Kubernetes version for the EKS control plane
-  vpc_id           = module.vpc.vpc_id            # Use VPC ID output from the VPC module
-  subnet_id        = module.vpc.private_subnet_ids # Use private subnet IDs from the VPC module
-  node_groups      = var.node_groups             # Map of node group configurations to launch worker nodes
+  eks_cluster_name = var.eks_cluster_name         
+  cluster_version  = var.cluster_version         
+  vpc_id           = module.vpc.vpc_id            
+  subnet_id        = module.vpc.private_subnet_ids 
+  node_groups      = var.node_groups             
 }
