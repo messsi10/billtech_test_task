@@ -6,13 +6,13 @@ module "eks_vpc" {
   cidr = var.vpc_cidr
   azs  = var.availability_zones 
 
-  enable_nat_gateway = false  # Changed from true to false - you're creating NAT manually
+  enable_nat_gateway = false  
   enable_dns_hostnames = true
   enable_dns_support   = true
 
   tags = {
-    Environment = "Dev"
-    Project     = "TerraformExample"
+    Environment = "test"
+    Project     = "test"
   }
 }
 
